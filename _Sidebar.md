@@ -1,0 +1,22 @@
+- [Homepage][homepage]
+- [安装][install]
+  - [基于 gem 包安装][gem based]
+  - [基于模板安装][template based]
+- [安装配置][install config]
+  - [基于 gem 包的安装配置][gem based config]
+  - [基于模板的安装配置][tamplate based config]
+- [主题配置][theme config]
+  - [_config.yml 文件配置][config file]
+  - [文章头信息配置][post config]
+
+
+[homepage]: https://github.com/showzeng/Minimalism/wiki
+[install]: https://github.com/showzeng/Minimalism/wiki/%E5%AE%89%E8%A3%85
+[gem based]: https://github.com/showzeng/Minimalism/wiki/%E5%AE%89%E8%A3%85#%E4%BD%BF%E7%94%A8-gem-%E5%8C%85%E5%AE%89%E8%A3%85
+[template based]: https://github.com/showzeng/Minimalism/wiki/%E5%AE%89%E8%A3%85#%E4%B8%8B%E8%BD%BD%E6%A8%A1%E6%9D%BF%E6%9C%AC%E5%9C%B0%E5%AE%89%E8%A3%85
+[install config]: https://github.com/showzeng/Minimalism/wiki/%E5%AE%89%E8%A3%85%E9%85%8D%E7%BD%AE
+[gem based config]: https://github.com/showzeng/Minimalism/wiki/%E5%AE%89%E8%A3%85%E9%85%8D%E7%BD%AE#%E5%9F%BA%E4%BA%8E-gem-%E5%8C%85%E5%AE%89%E8%A3%85
+[tamplate based config]: https://github.com/showzeng/Minimalism/wiki/%E5%AE%89%E8%A3%85%E9%85%8D%E7%BD%AE#%E5%9F%BA%E4%BA%8E%E6%A8%A1%E6%9D%BF%E5%AE%89%E8%A3%85
+[theme config]: https://github.com/showzeng/Minimalism/wiki/%E4%B8%BB%E9%A2%98%E9%85%8D%E7%BD%AE
+[config file]: https://github.com/showzeng/Minimalism/wiki/%E4%B8%BB%E9%A2%98%E9%85%8D%E7%BD%AE#_configyml-%E6%96%87%E4%BB%B6%E9%85%8D%E7%BD%AE
+[post config]: https://github.com/showzeng/Minimalism/wiki/%E4%B8%BB%E9%A2%98%E9%85%8D%E7%BD%AE#%E6%96%87%E7%AB%A0%E4%B8%AD%E7%9A%84%E5%A4%B4%E6%96%87%E4%BB%B6%E9%85%8D%E7%BD%AE

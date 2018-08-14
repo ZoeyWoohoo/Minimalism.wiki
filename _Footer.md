@@ -1,1 +1,1 @@
-Simple is beautiful.
+Minimalism slogan: 『Simple is beautiful.』

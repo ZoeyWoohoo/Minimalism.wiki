@@ -1,6 +1,6 @@
 - [Homepage][homepage]
 - [安装][install]
-  - [基于 gem 包安装][gem based]
+  - [使用 gem 包安装][gem based]
   - [基于模板安装][template based]
 - [安装配置][install config]
   - [基于 gem 包的安装配置][gem based config]

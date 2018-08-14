@@ -8,7 +8,7 @@
 - [主题配置][theme config]
   - [_config.yml 配置][config file]
   - [文章中的头文件配置][post config]
-
+- [Change Log]
 
 [homepage]: https://github.com/showzeng/Minimalism/wiki
 [install]: https://github.com/showzeng/Minimalism/wiki/%E5%AE%89%E8%A3%85
@@ -20,3 +20,4 @@
 [theme config]: https://github.com/showzeng/Minimalism/wiki/%E4%B8%BB%E9%A2%98%E9%85%8D%E7%BD%AE
 [config file]: https://github.com/showzeng/Minimalism/wiki/%E4%B8%BB%E9%A2%98%E9%85%8D%E7%BD%AE#_configyml-%E6%96%87%E4%BB%B6%E9%85%8D%E7%BD%AE
 [post config]: https://github.com/showzeng/Minimalism/wiki/%E4%B8%BB%E9%A2%98%E9%85%8D%E7%BD%AE#%E6%96%87%E7%AB%A0%E4%B8%AD%E7%9A%84%E5%A4%B4%E6%96%87%E4%BB%B6%E9%85%8D%E7%BD%AE
+[Change Log]: https://github.com/showzeng/Minimalism/wiki/Change-Log

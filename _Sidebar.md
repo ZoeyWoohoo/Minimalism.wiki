@@ -7,7 +7,7 @@
   - [基于模板安装][tamplate based config]
 - [主题配置][theme config]
   - [_config.yml 文件配置][config file]
-  - [文章头信息配置][post config]
+  - [文章中的头文件配置][post config]
 
 
 [homepage]: https://github.com/showzeng/Minimalism/wiki

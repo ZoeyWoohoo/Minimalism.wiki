@@ -9,6 +9,7 @@
   - [_config.yml 配置][config file]
   - [文章中的头文件配置][post config]
 - [新建文章脚本][new script]
+- [升级][update]
 - [Change Log]
 
 [homepage]: https://github.com/showzeng/Minimalism/wiki
@@ -22,4 +23,5 @@
 [config file]: https://github.com/showzeng/Minimalism/wiki/%E4%B8%BB%E9%A2%98%E9%85%8D%E7%BD%AE#_configyml-%E6%96%87%E4%BB%B6%E9%85%8D%E7%BD%AE
 [post config]: https://github.com/showzeng/Minimalism/wiki/%E4%B8%BB%E9%A2%98%E9%85%8D%E7%BD%AE#%E6%96%87%E7%AB%A0%E4%B8%AD%E7%9A%84%E5%A4%B4%E6%96%87%E4%BB%B6%E9%85%8D%E7%BD%AE
 [new script]: https://github.com/showzeng/Minimalism/wiki/%E6%96%B0%E5%BB%BA%E6%96%87%E7%AB%A0%E8%84%9A%E6%9C%AC
+[update]: https://github.com/showzeng/Minimalism/wiki/%E5%8D%87%E7%BA%A7
 [Change Log]: https://github.com/showzeng/Minimalism/wiki/Change-Log
